@@ -36,6 +36,6 @@ Computer Engineering student at Toronto Metropolitan University (graduating Apri
 
 - **Languages:** C, C++, Python
 - **Embedded:** STM32, Arm Cortex-M, FreeRTOS, I2C, SPI, UART, CMake, GDB
-- **Hardware:** KiCad, logic analyzers, oscilloscope
+- **Hardware:** KiCad, Logic Analyzers, Oscilloscope
 - **Robotics:** ROS2, MoveIt2, RViz2, Isaac Sim, Jetson Orin, OpenCV, YOLOv8
 - **Other:** Linux, Git, Docker
