@@ -28,6 +28,10 @@ Computer Engineering student at Toronto Metropolitan University (graduating Apri
 - YOLOv8 detections deprojected to 3D and moved into the robot base frame through the ROS2 TF tree, giving grasp poses for MoveIt2
 - Isaac Sim + Omniverse Replicator pipeline that generated 2,000+ labelled training images
 
+**First Insurance Funding (FIFC)**
+- Full Stack Developer (Summer 2026)
+- IT Support Intern (Summer 2025)
+
 ## Tools
 
 - **Languages:** C, C++, Python
