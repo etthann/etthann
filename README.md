@@ -29,8 +29,8 @@ Computer Engineering student at Toronto Metropolitan University (graduating Apri
 - Isaac Sim + Omniverse Replicator pipeline that generated 2,000+ labelled training images
 
 **First Insurance Funding (FIFC)**
-- Full Stack Developer Intern (Summer 2026)
-- IT Support Intern (Summer 2025)
+- Full Stack Developer Intern (Summer 2025)
+- IT Support Intern (Summer 2024)
 
 ## Tools
 
